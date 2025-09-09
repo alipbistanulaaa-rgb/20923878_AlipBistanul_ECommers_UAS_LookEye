@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marble Edge — LookEye</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="container header-inner">
+    <div class="logo">LookEye</div>
+    <nav>
+      <ul>
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="products.html">Produk</a></li>
+        <li><a href="contact.html">Kontak</a></li>
+      </ul>
+    </nav>
+    <button id="to-cart" class="cart-icon">🛒 <span id="cart-count">0</span></button>
+  </div>
+</header>
+
+<main class="container section">
+  <div class="grid" style="grid-template-columns:1.2fr 1fr;">
+    <div class="card reveal">
+      <img src="images/marble-edge.jpg" alt="Marble Edge" style="height:420px">
+    </div>
+    <div class="card reveal">
+      <div class="card-body" style="background:#fff;color:#181716">
+        <h2 style="margin-top:0;font-family:Poppins">Marble Edge</h2>
+        <p class="price" style="font-size:20px">Rp 375.000</p>
+        <p class="desc" style="min-height:auto;color:#4d4942">
+          Koleksi Marble Edge dari LookEye menghadirkan kualitas lensa jernih dan bingkai ergonomis.
+          Cocok untuk pemakaian harian maupun sesi kerja panjang—ringan, kokoh, dan mudah dipadu padan.
+        </p>
+        <div class="actions">
+          <button class="btn" onclick='addToCart({"slug": "marble-edge", "name": "Marble Edge", "price": 375000, "img": "images/marble-edge.jpg"})'>Beli</button>
+          <a class="btn secondary" href="products.html">Kembali</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2025 LookEye. All rights reserved.</p>
+    <p>Foto hero oleh <a href="https://unsplash.com/@nasen?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash" target="_blank" rel="noreferrer">Unsplash</a>.</p>
+    <p>Kontak: <a href="mailto:lookeye@gmail.com">lookeye@gmail.com</a> · <a href="tel:+62816633227000">0816633227000</a> · Jl. Bandung kota no 90</p>
+  </div>
+</footer>
+<script src="js/script.js"></script>
+<div id="toast" class="toast" aria-live="polite"></div>
+
+</body>
+</html>

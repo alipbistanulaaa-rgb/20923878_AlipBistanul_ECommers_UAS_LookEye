@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Produk — LookEye</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="container header-inner">
+    <div class="logo">LookEye</div>
+    <nav>
+      <ul>
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="products.html">Produk</a></li>
+        <li><a href="contact.html">Kontak</a></li>
+      </ul>
+    </nav>
+    <button id="to-cart" class="cart-icon">🛒 <span id="cart-count">0</span></button>
+  </div>
+</header>
+
+<main class="container section">
+  <h2>Semua Produk</h2>
+  <div class="grid" id="product-grid"></div>
+</main>
+<script>
+window.PRODUCTS = [{"slug": "noir-vision", "name": "Noir Vision", "price": 350000, "price_str": "Rp 350.000", "short": "Bingkai hitam bold & profesional.", "img": "images/noir-vision.jpg"}, {"slug": "amber-stripes", "name": "Amber Stripes", "price": 325000, "price_str": "Rp 325.000", "short": "Motif kayu hangat yang mewah.", "img": "images/amber-stripes.jpg"}, {"slug": "citrus-glow", "name": "Citrus Glow", "price": 300000, "price_str": "Rp 300.000", "short": "Transparan kuning yang fresh.", "img": "images/citrus-glow.jpg"}, {"slug": "marble-edge", "name": "Marble Edge", "price": 375000, "price_str": "Rp 375.000", "short": "Marble monokrom modern & edgy.", "img": "images/marble-edge.jpg"}, {"slug": "midnight-shade", "name": "Midnight Shade", "price": 400000, "price_str": "Rp 400.000", "short": "Sunglasses klasik proteksi UV.", "img": "images/midnight-shade.jpg"}, {"slug": "cafe-round", "name": "Café Round", "price": 289000, "price_str": "Rp 289.000", "short": "Frame bulat ala coffee-corner, ringan & timeless.", "img": "images/cafe-round.jpg"}, {"slug": "terra-cat", "name": "Terra Cat", "price": 315000, "price_str": "Rp 315.000", "short": "Cat-eye earthy tone untuk look elegan kasual.", "img": "images/terra-cat.jpg"}, {"slug": "ombre-square", "name": "Ombre Square", "price": 389000, "price_str": "Rp 389.000", "short": "Perpaduan hitam–tortoise persegi yang tegas.", "img": "images/ombre-square.jpg"}];
+</script>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2025 LookEye. All rights reserved.</p>
+    <p>Foto hero oleh <a href="https://unsplash.com/@nasen?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash" target="_blank" rel="noreferrer">Unsplash</a>.</p>
+    <p>Kontak: <a href="mailto:lookeye@gmail.com">lookeye@gmail.com</a> · <a href="tel:+62816633227000">0816633227000</a> · Jl. Bandung kota no 90</p>
+  </div>
+</footer>
+<script src="js/script.js"></script>
+<div id="toast" class="toast" aria-live="polite"></div>
+
+</body>
+</html>
